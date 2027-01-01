@@ -1,0 +1,10 @@
+# Hasil build Hugo — dibuat ulang saat deploy, jangan di-commit
+public/
+resources/_gen/
+.hugo_build.lock
+
+# Sistem operasi / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
