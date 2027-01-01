@@ -3,14 +3,14 @@ enable  : true
 title   : ARMADA SEWA MOBIL JOGJA
 members :
   - name  : City Car
-    image : https://aceapugtar.cloudimg.io/gigitdemo.my.id/wuling.jpg?w=400&radius=25&force_format=png&
+    image : https://raw.githubusercontent.com/ariefbuddies/bening-out/master/uploads/agya.jpg
     designation : Mulai 250 Ribu / Hari
     description : Cocok untuk keliling kota, urusan kampus, dan perjalanan berdua. Irit bahan bakar dan mudah parkir.
   - name  : MPV Keluarga
-    image : https://aceapugtar.cloudimg.io/beningabaditransport.com/images/wuling.jpg?w=400&radius=25&force_format=png&
+    image : https://raw.githubusercontent.com/ariefbuddies/bening-out/master/uploads/agya.jpg
     designation : Hubungi Kami untuk Tarif
     description : Kabin lega untuk keluarga atau rombongan kecil, nyaman untuk wisata ke Prambanan, Borobudur, dan pantai selatan.
   - name  : Wuling Air EV
-    image : https://aceapugtar.cloudimg.io/beningabaditransport.com/images/wuling-price.jpg?w=400&radius=25&force_format=png&
+    image : https://raw.githubusercontent.com/ariefbuddies/bening-out/master/uploads/avanza-manual.jpg
     designation : 350 Ribu / 6 Jam | 450 Ribu / Hari
     description : Mobil listrik mungil untuk mobilitas kota yang hemat dan ramah lingkungan.

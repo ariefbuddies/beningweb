@@ -2,7 +2,7 @@
 title: "Candi Boko"
 date: 2023-01-01
 description : "Candi Boko Yogyakarta"
-image: https://aceapugtar.cloudimg.io/gigitdemo.my.id/Candi%20Boko.jpg?h=300&radius=25&force_format=png&
+image: https://raw.githubusercontent.com/ariefbuddies/bening-out/master/uploads/batu-papal-yogyakarta.jpg
 tags: ["sewa mobil jogja", "obyek wisata"]
 ---
 
