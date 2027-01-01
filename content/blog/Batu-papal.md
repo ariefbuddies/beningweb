@@ -2,7 +2,7 @@
 title: "Batu Papal"
 date: 2022-12-01
 description : "Batu Papal"
-image: https://aceapugtar.cloudimg.io/raw.githubusercontent.com/ariefbuddies/bening-out/master/uploads/batu-papal-yogyakarta.jpg?h=300&radius=25&force_format=png&
+image: https://raw.githubusercontent.com/ariefbuddies/bening-out/master/uploads/batu-papal-yogyakarta.jpg
 tags: ["sewa mobil jogja", "obyek wisata jogja"]
 ---
 Batu Papal
