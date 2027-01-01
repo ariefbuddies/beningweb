@@ -1,20 +1,25 @@
 enable  : true
-title   : Kenapa Mobil kami berbeda dengan yg lain??
+title   : Kenapa sewa mobil di Bening Abadi Transport?
 description: >
-  Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequun. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  Butuh mobil untuk keliling Yogyakarta, urusan kampus, kerja, atau liburan
+  keluarga? Bening Abadi Transport menyediakan sewa mobil lepas kunci maupun
+  dengan sopir/driver, dengan unit yang bersih dan terawat. Lokasi kami dekat
+  UGM dan UNY, dan kami melayani pengantaran serta pengambilan unit di area
+  dalam kota pada jam operasional.
   <br>
   <br>
-  **Temporibus autem quibusdam et aut off**
+  **Harga mulai 250 ribu per hari. Booking cukup lewat telepon atau WhatsApp.**
 image   : images/about/about-company.jpg
 aboutItem:
-  - title : Why Choose Us
-    description: > 
-      Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas.
-
-  - title : What You Get
-    description: > 
-      Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas.
-
-  - title : Meet The Energy
-    description: > 
-      Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas.
+  - title : Lepas Kunci atau Dengan Sopir
+    description: >
+      Pilih lepas kunci untuk fleksibilitas penuh, atau dengan sopir yang
+      hafal jalan Yogyakarta untuk perjalanan yang santai.
+  - title : Antar Jemput Area Kota
+    description: >
+      Gratis pengantaran dan pengambilan mobil di area dalam kota pada jam
+      09.00-21.00 WIB, termasuk stasiun dan hotel.
+  - title : Syarat Mudah
+    description: >
+      Cukup 3 tanda pengenal (KTP, NPWP, SIM, paspor, ID kerja, atau BPJS)
+      dan nomor HP yang bisa dihubungi.

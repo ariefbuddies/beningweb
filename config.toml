@@ -25,9 +25,14 @@ weight = 3
 
 
 [[menu.main]]
+name = "Paket Wisata Jogja"
+url = "paketwisata/"
+weight = 4
+
+[[menu.main]]
 name = "Obyek Wisata Jogja/Blog"
 url = "blog/"
-weight = 4
+weight = 5
 
 # Site Params
 [params]
@@ -36,7 +41,7 @@ logo = "images/logo.png"
 dateFormat = "6 January 2006"
 # Meta data
 description = "Sewa Mobil Jogja. Lepas Kunci. Sopir / Driver. Rental Motor. Penginapan. Kamar. Homestay. Murah. City Car. MPV. Langsung Telp/WA 0818 267 443"
-author = "Themefisher"
+author = "Bening Abadi Transport"
 # Google Analitycs
 # googleAnalitycsID = "Your ID"
 # contact form action
@@ -55,15 +60,15 @@ btnURL = ""
 
 # flip text
 [[params.banner.flipText]]
-title = "ADA MOBIL BARU GAESS!!"
+title = "SEWA MOBIL MULAI 250K/HARI"
 [[params.banner.flipText]]
-title = "WULING AIR EV LR!!!"
+title = "SEWA MOTOR MULAI 70K/HARI"
 [[params.banner.flipText]]
-title = "Per 6 Jam 350k!!"
+title = "PENGINAPAN MULAI 150K/MALAM"
 [[params.banner.flipText]]
-title = "PerDay 450k!!"
+title = "ANTAR JEMPUT AREA KOTA"
 [[params.banner.flipText]]
-title = "BURUANN!!!"
+title = "BOOKING VIA WHATSAPP"
 
 # Homepage About Section
 [params.penginapan]
