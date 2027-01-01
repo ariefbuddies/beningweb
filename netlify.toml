@@ -1,16 +1,28 @@
+# Deploy beningweb di Netlify (satu-satunya jalur deploy).
+# Alamat bawaan Netlify dulu; domain khusus menyusul bila diperlukan.
+
 [build]
   publish = "public"
   command = "hugo --minify --gc"
-  
+
 [build.environment]
-  HUGO_VERSION = "0.87.0"
+  HUGO_VERSION = "0.102.3"
+  HUGO_ENV = "production"
   HUGO_BASEURL = "/"
 
+# Pratinjau pull request dan branch memakai alamat pratinjau Netlify.
+[context.deploy-preview]
+  command = "hugo --minify --gc --baseURL $DEPLOY_PRIME_URL/"
+
+[context.branch-deploy]
+  command = "hugo --minify --gc --baseURL $DEPLOY_PRIME_URL/"
+
 [[headers]]
-  for = "/*" # This defines which paths this specific [[headers]] block will cover.
+  for = "/*"
 
 [headers.values]
   X-Frame-Options = "DENY"
+  X-Content-Type-Options = "nosniff"
   X-XSS-Protection = "1; mode=block"
   Referrer-Policy = "same-origin"
   Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
